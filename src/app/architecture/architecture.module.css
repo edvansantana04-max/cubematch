@@ -1,0 +1,106 @@
+.layerList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.layerBtn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  width: 100%;
+}
+
+.layerBtn:hover {
+  background: rgba(59, 130, 246, 0.05);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+.activeLayerBtn {
+  background: rgba(59, 130, 246, 0.08) !important;
+  color: var(--accent-blue) !important;
+  border-color: rgba(59, 130, 246, 0.25) !important;
+  font-weight: 600;
+  box-shadow: var(--shadow-sm);
+}
+
+.layerNum {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  background: rgba(148, 163, 184, 0.06);
+  border: 1px solid var(--border-color);
+  padding: 2px 6px;
+  border-radius: 4px;
+  width: 32px;
+  text-align: center;
+}
+
+.activeLayerBtn .layerNum {
+  background: rgba(59, 130, 246, 0.15);
+  border-color: rgba(59, 130, 246, 0.3);
+  color: var(--accent-blue);
+}
+
+.layerName {
+  font-size: 13px;
+  flex: 1;
+}
+
+.statusDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--success);
+  box-shadow: 0 0 6px var(--success);
+}
+
+/* Layer Detail section styling */
+.layerDetailNum {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: 0.8px;
+}
+
+.layerDetailName {
+  font-family: var(--font-body);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 4px;
+}
+
+.layerDesc {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.bestPracticesList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 20px;
+}
+
+.practiceItem {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}

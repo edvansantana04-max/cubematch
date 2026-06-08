@@ -1,0 +1,209 @@
+.timeline {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 100%;
+}
+
+.item {
+  display: flex;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.item:last-child {
+  margin-bottom: 0;
+}
+
+.timeWrapper {
+  width: 80px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 16px;
+  padding-top: 10px;
+}
+
+.time {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.lineWrapper {
+  width: 40px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  border: 2px solid var(--bg-primary);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+.icon {
+  font-size: 14px;
+}
+
+.line {
+  width: 2px;
+  position: absolute;
+  top: 32px;
+  bottom: -24px;
+  background: linear-gradient(180deg, var(--agent-color) 0%, rgba(148, 163, 184, 0.08) 100%);
+  z-index: 1;
+}
+
+.contentWrapper {
+  flex: 1;
+  padding-left: 8px;
+}
+
+.eventCard {
+  border-left: 3px solid var(--agent-color);
+  transition: all var(--transition-base);
+}
+
+.activeCard {
+  border-color: var(--agent-color) !important;
+  box-shadow: var(--shadow-glow), var(--shadow-md) !important;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.titleInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.agentName {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--agent-color);
+  letter-spacing: 0.5px;
+}
+
+.actionTitle {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.badgeWrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.layerBadge {
+  background: rgba(148, 163, 184, 0.08);
+  color: var(--text-secondary);
+  font-size: 10px;
+  font-weight: 500;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+}
+
+.detailText {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.expandedContent {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-color);
+  animation: fadeIn 0.25s ease-out;
+}
+
+.metadataGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.metaItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metaLabel {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.metaVal {
+  font-size: 12px;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.expandHint {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+  font-size: 10px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.eventCard:hover .expandHint {
+  color: var(--text-secondary);
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 48px 24px;
+}
+
+.emptyIcon {
+  font-size: 40px;
+  margin-bottom: 12px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.emptyText {
+  color: var(--text-muted);
+  max-width: 320px;
+  font-size: 13px;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}

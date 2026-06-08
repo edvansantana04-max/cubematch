@@ -1,0 +1,70 @@
+.card {
+  border-radius: var(--radius-lg);
+  position: relative;
+  transition: all var(--transition-base);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Padding variants */
+.pad-none { padding: 0; }
+.pad-sm { padding: 12px; }
+.pad-md { padding: 20px; }
+.pad-lg { padding: 32px; }
+
+/* Visual variants */
+.default {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.glass {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+}
+
+.gradient {
+  background: linear-gradient(135deg, #111827 0%, #0f172a 100%);
+  border: 1px solid var(--border-color);
+}
+
+.gradient::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent-gradient);
+}
+
+.outlined {
+  background: transparent;
+  border: 1px dashed var(--border-color);
+}
+
+/* Hover effect */
+.hoverable {
+  cursor: pointer;
+}
+
+.hoverable:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-md);
+}
+
+.hoverable.glass:hover {
+  background: var(--bg-card-hover);
+}
+
+/* Glowing */
+.glowing {
+  box-shadow: var(--shadow-glow), var(--shadow-sm);
+}
+
+.glowing.hoverable:hover {
+  box-shadow: 0 0 35px rgba(59, 130, 246, 0.2), var(--shadow-lg);
+}
